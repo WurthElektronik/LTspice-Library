@@ -1,15 +1,15 @@
 **************************************************
-* Manufacturer:           Wurth Elektronik 
+* Manufacturer:           Würth Elektronik 
 * Kinds:                  SMT White Top view PLCC
 * Matchcode:              WL-SWTP
 * Library Type:           LTspice
-* Version:                rev22a
+* Version:                rev26a
 * Created/modified by:    Ella      
-* Date and Time:          2022-03-02
+* Date and Time:          2026-09-24
 * Team:                   eiSos EDA Service  
 * Contact:                libraries@we-online.com
 **************************************************
-* Copyright(C) 2022 Würth Elektronik eiSos GmbH & Co. KG
+* Copyright(C) 2026 Würth Elektronik eiSos GmbH & Co. KG
 * All Rights Reserved.
 **************************************************
 * Disclaimer: While Würth Elektronik eiSos has made every reasonable effort to ensure the accuracy
@@ -454,28 +454,162 @@ D1 1 2 led
 + IBV=100.00E-6
 .ends
 ******
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.subckt 3030_1583032658 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 3030_1583032578 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 3030_1583032508 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 3030_1583032408 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 3030_1583032308 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 3030_1583032278 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.3915
++ RS=.7485
++ IKF=5.4174
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832658 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832578 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832508 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832408 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832308 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
+.subckt 2835_1582832278 1 2 
+D1 1 2 led
+.MODEL led D
++ IS=10.000E-21
++ N=2.4635
++ RS=1.0711
++ IKF=1.3726
++ CJO=1.0000E-12
++ M=.3333
++ VJ=.75
++ TT=5.0000E-9
+.ends
+******
 
 
 
